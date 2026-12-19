@@ -1,0 +1,27 @@
+[
+  {
+    "file": "python.tar.gz",
+    "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.13.18%2B20261215-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+    "sha256": "8eeb270d51cc9cd544cb6c314719f170b251859b61016ec7915494d016ef5932"
+  },
+  {
+    "file": "node.zip",
+    "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-win-x64.zip",
+    "sha256": "97cde0e6f2bfc44422cdb37ea507ca06f257b8bd70852ee532d44684e46561fc"
+  },
+  {
+    "file": "ffmpeg.zip",
+    "url": "https://github.com/GyanD/codexffmpeg/releases/download/9.1/ffmpeg-9.1-essentials_build.zip",
+    "sha256": "b9bbbb3acece000cbeec994f856649354e52c773807841e78908374b24d658fd"
+  },
+  {
+    "file": "kokoro-v1.0.int8.onnx",
+    "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
+    "sha256": "6e742170d309016e5891a994e1ce1559c702a2ccd0075e67ef7157974f6406cb"
+  },
+  {
+    "file": "voices-v1.0.bin",
+    "url": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
+    "sha256": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  }
+]

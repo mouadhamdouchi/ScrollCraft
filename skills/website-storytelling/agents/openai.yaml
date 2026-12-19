@@ -1,0 +1,4 @@
+interface:
+  display_name: "Website Storytelling"
+  short_description: "Turn a live site or local app into a narrated showcase"
+  default_prompt: "Use $website-storytelling to make a finished product video from this website or local project."

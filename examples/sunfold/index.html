@@ -1,0 +1,71 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sunfold — A light planner for photographers</title><link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#212622;background:#faf8f1;font:20px 'Segoe UI',sans-serif;line-height:1.45}
+main{max-width:1500px;margin:auto;padding:0 5.5%}nav,.row,.tabs,.phases{display:flex;align-items:center;justify-content:space-between}
+nav{padding:24px 0;border-bottom:1px solid #d7d6ce}b{font-size:32px;letter-spacing:-1.7px;display:flex;gap:10px;align-items:center}b i{background:repeating-conic-gradient(#ea602a 0deg 8deg,transparent 8deg 15deg);border-radius:100%;width:37px;height:37px}
+a{color:inherit;text-decoration:none;font-weight:500}nav div{display:flex;gap:35px;font-size:18px}a:hover{color:#bf4826}
+h1,h2{font:normal 66px Georgia;letter-spacing:-3px;line-height:1.02;margin:0}em{color:#b94722}h2{font-size:58px}
+.row{padding:35px 0 27px;gap:20px;align-items:flex-end}.tabs{background:#ecebe3;border:1px solid #deded2;padding:5px;border-radius:50px}
+button{background:transparent;border:none;color:inherit;font:600 18px 'Segoe UI';padding:12px 23px;cursor:pointer;border-radius:40px;transition:background .3s,color .3s}
+button:hover{background:#dedacf}.active{background:#202d2c;color:#fff}.active:hover{background:#344544}
+#land{position:relative;border-radius:27px;overflow:hidden;background:linear-gradient(#72acbf,#ffeac5 79%);color:white;isolation:isolate}
+svg{display:block;width:100%}#wash,#night{transition:opacity 1s;position:absolute;inset:0;z-index:-1;opacity:0}#wash{background:linear-gradient(#b76e6e,#ffab67 53%,#ffedaf 76%)}#night{background:linear-gradient(#142954,#525b9d 58%,#d48a9c)}
+#sun,#sea,#shade,#glow{transition:all 1s ease-in-out}.gold #wash,.blue #night{opacity:1}
+.gold #sun{transform:translate(365px,168px)}.blue #sun{transform:translate(424px,310px);opacity:.08}
+.gold #sea{fill:#ae6260}.blue #sea{fill:#303966}.blue #shade{fill:#111d3b}.gold #shade{fill:#392d38}
+.info{position:absolute;bottom:7%;left:4%;text-shadow:0 2px 10px #10151b66}.info strong{font:52px Georgia;letter-spacing:-2px}
+small{font:600 15px 'Segoe UI';letter-spacing:2.5px;text-transform:uppercase;display:block}
+.phases{padding:18px 0;gap:14px}.phases button{flex:1;border:1px solid #dadad0;text-align:left;border-radius:16px;padding:15px 24px;font-size:21px}
+.phases span{float:right;font-weight:400}.phases .active{background:#f5e5d5;color:#9a3a18;border-color:#e6a176}
+section{padding:90px 0 100px}section small{margin-bottom:16px;color:#b84722}.list{margin-top:42px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}
+article{background:#e4edef;padding:32px;border-radius:24px}article+article{background:#fce2bf}article:last-child{background:#dedff3}article h3{margin:12px 0 10px;font:38px Georgia;letter-spacing:-1.4px}article p{min-height:62px;margin:0 0 25px}article strong{font-size:21px}
+#detail{display:flex;align-items:center;gap:30px;margin:26px 0 0;background:#233735;color:#faf8f1;padding:28px 36px;border-radius:20px}#detail button{background:#fbf4e4;color:#202d2c;margin-left:auto;white-space:nowrap}#detail p{margin:6px 0 0;font-size:19px}#detail h3{margin:0;font-size:25px}
+footer{padding:28px 0;border-top:1px solid #d7d6ce;font-size:16px;display:flex;justify-content:space-between}
+@media(max-width:1000px){.row{align-items:start;flex-direction:column}h1,h2{font-size:44px}.list{grid-template-columns:1fr}.phases{flex-direction:column;align-items:stretch}.info strong{font-size:30px}nav div{gap:10px}#detail{flex-wrap:wrap}}
+@media(max-width:580px){nav div a:first-child{display:none}.info strong{font-size:23px}small{font-size:11px}button{font-size:15px;padding:10px 15px}#land svg{height:240px;width:160%;margin-left:-46%}.tabs{max-width:100%}}
+</style></head><body id="top"><main>
+<nav><b><i></i>Sunfold</b><div><a href="#top">Light planner</a><a id="guide" href="#shoot">Field guide ↘</a></div></nav>
+<div class="row"><h1>Follow the <em>light.</em></h1><div class="tabs"><button id="porto" class="active">Porto</button><button id="lisbon">Lisbon</button><button id="tangier">Tangier</button></div></div>
+<div id="land"><div id="wash"></div><div id="night"></div>
+<svg viewBox="0 0 1280 440" xmlns="http://www.w3.org/2000/svg" aria-label="Illustrated panorama of the coast and the path of the sun">
+<defs><radialGradient id="halo"><stop stop-color="#ffe193" stop-opacity=".96"/><stop offset="1" stop-color="#ffcc71" stop-opacity="0"/></radialGradient><linearGradient id="haze" x2="0" y2="1"><stop stop-color="#ffddb8" stop-opacity=".45"/><stop offset="1" stop-color="#ffddb8" stop-opacity=".1"/></linearGradient></defs>
+<path d="M125 335Q630 -220 1155 335" stroke="#fff" stroke-opacity=".72" stroke-width="2" stroke-dasharray="4 7" fill="none"/>
+<g id="sun"><circle cx="637" cy="60" r="196" fill="url(#halo)"/><circle cx="637" cy="60" r="40" fill="#fff7ce"/></g>
+<g fill="none" stroke="#283d46" stroke-width="2.5"><path d="M408 126q9 -2 15 7q5 -11 15 -12m-95 30q12 -3 18 6q4 -11 13 -12m83 -53q9 -1 14 6q4 -8 14 -9"/></g>
+<path fill="#58656a" opacity=".55" d="M0 200L135 153 261 191 425 174 592 245 735 211 780 227 989 189 1126 216 1280 172V316H0Z"/>
+<path fill="url(#haze)" d="M0 95Q580 298 1280 200V314H0Z"/>
+<path fill="#455967" opacity=".72" d="M0 207L350 254 522 229 781 285 944 250 1010 263 1280 208V330H0Z"/>
+<path id="sea" d="M0 285H1280V440H0Z" fill="#407b88"/>
+<g id="waves"></g>
+<path d="M828 440l92-32 87-14 51-35 13-9 67-23 16-16 126-52v181" fill="#253840"/>
+<g id="town"></g>
+<path fill="#354749" d="M0 96l97 62 104 25 81 61 211 38 144 35 64 29H0"/>
+<g id="town2"></g>
+<path id="shade" d="M0 177l89 35 82-22 94 75 91 35 47 14 30 18 85 9 30 21 112 14 114 64H0" fill="#152e31"/>
+<g fill="#13282b"><path d="M436 340q17-195 34 0m-64 0q14-134 28 0m-40 0q11-110 22 0M1135 440q24-275 48 0m-13 0q28-340 56 0m-10 0q29-233 58 0"/><path d="M930 440l70-22 102-38 75-15 103-15v90"/></g>
+<g transform="translate(794,325)"><path d="M-19 2h46l-8 6h-30Z" fill="#16272d"/><path d="M0-48V0H-18Zm4 5L23 0H4" fill="#fff6d8"/></g>
+</svg><div class="info"><small id="place"></small><strong id="time"></strong></div></div>
+<div class="phases"><button class="active" id="day">Daylight <span>12:00</span></button><button id="gold">Golden hour <span></span></button><button id="blue">Blue hour <span></span></button></div>
+<section id="shoot"><small>Field guide &nbsp; / &nbsp; June 21</small><h2>What will you <em>shoot?</em></h2>
+<div class="list"><article><small>01 &nbsp; / &nbsp; Daylight</small><h3>Architecture</h3><p>Look for bold lines and crisp shadows on pale walls.</p><strong>12:00</strong></article><article id="portrait"><small>02 &nbsp; / &nbsp; Golden hour</small><h3>Portraits</h3><p>Turn your subject away from the sun for a rim of warm light.</p><strong></strong></article><article id="city"><small>03 &nbsp; / &nbsp; Blue hour</small><h3>Cityscapes</h3><p>Catch the first streetlights against a deep blue sky.</p><strong></strong></article></div>
+<div id="detail"><div><h3 id="slot"></h3><p id="hint"></p></div><button id="earlier">Add 20 min setup</button></div></section>
+<footer><span>Sunfold &nbsp; / &nbsp; Illustrated demo · Sample times</span><a id="back" href="#top">Back to planner ↑</a></footer></main>
+<script>
+const el=id=>document.getElementById(id);
+let seed=77;function rand(){seed=(seed*16807)%2147483647;return seed/2147483647}
+for(let i=0;i<130;i++){let x=rand()*1300,y=rand()*148+286;el('waves').innerHTML+='<rect x="'+x+'" y="'+y+'" width="'+(rand()*68+3)+'" height="1.8" fill="#fff4cd" opacity="'+(.1+rand()*.37)+'"/>'}
+function houses(id,left){let html='';for(let i=0;i<32;i++){let x=left?i*18+96:1280-i*12,y=(left?150+i*6:210+i*6)+rand()*46,w=rand()*32+21,h=rand()*46+47;
+html+='<g transform="translate('+x+' '+y+')"><rect width="'+w+'" height="'+h+'" fill="'+['#bd694c','#d99562','#f6d5a2','#fbebce'][i%4]+'"/><path d="M-3 0L'+w/2+' -15L'+(w+3)+' 0" fill="#843c29"/><rect x="6" y="10" width="7" height="14" fill="#344449"/><rect x="6" y="34" width="7" height="14" fill="#344449"/><rect width="'+w*.3+'" height="'+h+'" x="'+w*.7+'" fill="#302834" opacity=".4"/></g>'}el(id).innerHTML=html}
+houses('town',false);houses('town2',true)
+const data={porto:['Porto','Portugal','20:36','21:12'],lisbon:['Lisbon','Portugal','20:29','21:05'],tangier:['Tangier','Morocco','20:13','20:49']};
+let place='porto',phase='day',setup=false;
+function refresh(){
+let [name,country,g,b]=data[place],t={day:'12:00',gold:g,blue:b}[phase],label={day:'Daylight',gold:'Golden hour',blue:'Blue hour'}[phase];
+el('land').className=phase;el('place').textContent=name+'   /   '+country+'   ·   June 21';el('time').textContent=label+'   '+t;
+for(let id of [...Object.keys(data),'day','gold','blue']){el(id).classList.toggle('active',id===place||id===phase);el(id).onclick=()=>{if(data[id])place=id;else phase=id;setup=false;refresh()}}
+for(let id of ['gold','blue','portrait','city'])el(id).lastElementChild.textContent=['gold','portrait'].includes(id)?g:b;
+let a=t.split(':'),m=+a[0]*60 + +a[1] -20;
+el('slot').textContent=name+'   /   '+label+' at '+t;el('hint').textContent=setup?'Arrive at '+Math.floor(m/60)+':'+String(m%60).padStart(2,'0')+' to set up your shot.':'Leave time to frame your shot before the light changes.';el('earlier').textContent=setup?'Remove setup':'Add 20 min setup'}
+el('earlier').onclick=()=>{setup=!setup;refresh()};refresh()
+</script></body></html>

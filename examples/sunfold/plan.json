@@ -1,0 +1,190 @@
+{
+  "brand": "Sunfold",
+  "accent": "#ffb77b",
+  "voice": "af_heart",
+  "speed": 0.96,
+  "static": true,
+  "purpose": "Help photographers plan a coastal shoot around the changing light. Sunfold is an illustrated demo with sample times.",
+  "story": "A photographer has one evening in Lisbon. Compare three kinds of light, pick a portrait window, and find the time to arrive.",
+  "shots": [
+    {
+      "title": "One evening.\nOne shot.",
+      "tag": "A photographer’s dilemma",
+      "layout": "split",
+      "say": [
+        "You have one evening in Lisbon, and one portrait to get right.",
+        "When should you take the shot?"
+      ],
+      "frame": [
+        0.5,
+        0.5,
+        1.05
+      ]
+    },
+    {
+      "title": "Pick your city",
+      "tag": "Light planner",
+      "click": "#lisbon",
+      "cue": 1,
+      "offset": 0.15,
+      "expect": [
+        "#place",
+        "Lisbon"
+      ],
+      "frame": [
+        0.77,
+        0.44,
+        1.047
+      ],
+      "say": [
+        "Open Sunfold and start with the city.",
+        "Choose Lisbon, and the times shift to match your location."
+      ]
+    },
+    {
+      "title": "Read the shadows",
+      "tag": "Daylight",
+      "mark": "#day",
+      "frame": [
+        0.106,
+        0.9,
+        1.642
+      ],
+      "say": [
+        "At noon, the shadows are sharp.",
+        "Beautiful on a whitewashed wall, but a little harsh on a face."
+      ]
+    },
+    {
+      "title": "A warmer palette",
+      "tag": "Golden hour",
+      "click": "#gold",
+      "offset": 0.7,
+      "expect": [
+        "#time",
+        "20:29"
+      ],
+      "frame": [
+        0.5,
+        0.85,
+        1.09
+      ],
+      "say": [
+        "Switch to golden hour.",
+        "Watch the sun dip, and the whole waterfront turn amber.",
+        "This is the light you came for."
+      ]
+    },
+    {
+      "title": "Stay a little longer",
+      "tag": "Blue hour",
+      "click": "#blue",
+      "cue": 1,
+      "offset": 0.18,
+      "expect": [
+        "#time",
+        "21:05"
+      ],
+      "frame": [
+        0.55,
+        0.44,
+        1.08
+      ],
+      "say": [
+        "What if you wait another half hour?",
+        "Blue hour brings a cooler sky, just as the streetlights come on."
+      ]
+    },
+    {
+      "title": "Make the call",
+      "tag": "Portrait session",
+      "click": "#gold",
+      "offset": 0.65,
+      "expect": [
+        "#slot",
+        "20:29"
+      ],
+      "mark": ".info",
+      "frame": [
+        0.16,
+        0.94,
+        1.39
+      ],
+      "say": [
+        "For this portrait, go back to gold.",
+        "In this example, your window starts at eight twenty-nine."
+      ]
+    },
+    {
+      "title": "Frame the portrait",
+      "tag": "Field guide",
+      "click": "#guide",
+      "glide": 2.1,
+      "offset": 0.86,
+      "mark": "#portrait",
+      "frame": [
+        0.5,
+        0.48,
+        1.085
+      ],
+      "expect": [
+        "#portrait",
+        "20:29"
+      ],
+      "say": [
+        "Open the field guide for a simple trick.",
+        "Put the sun behind your subject, and let the light trace their shoulders."
+      ]
+    },
+    {
+      "title": "Arrive with time",
+      "tag": "Setup",
+      "click": "#earlier",
+      "offset": 1.04,
+      "mark": "#hint",
+      "frame": [
+        0.103,
+        0.797,
+        1.61
+      ],
+      "expect": [
+        "#hint",
+        "20:09"
+      ],
+      "say": [
+        "Give yourself twenty minutes to set up.",
+        "Now you know when to arrive.",
+        "Eight oh nine, with time to find your angle."
+      ]
+    },
+    {
+      "title": "The light is yours",
+      "tag": "Back to the coast",
+      "click": "#back",
+      "glide": 2.2,
+      "offset": 0.7,
+      "frame": [
+        0.5,
+        0.4,
+        1.055
+      ],
+      "say": [
+        "Back at the waterfront, the plan is simple.",
+        "Find the frame, then wait for the light."
+      ]
+    },
+    {
+      "title": "Sunfold",
+      "tag": "A light planner for photographers",
+      "layout": "split",
+      "frame": [
+        0.5,
+        0.5,
+        1.04
+      ],
+      "say": [
+        "Sunfold. Plan the light before you pack your camera."
+      ]
+    }
+  ]
+}
