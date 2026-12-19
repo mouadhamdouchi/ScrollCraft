@@ -3,7 +3,7 @@
 param([switch]$FromCheckout, [switch]$BackupExisting)
 $ErrorActionPreference = 'Stop'
 if (-not $FromCheckout) {
-    $git = (Get-Command git.exe -CommandType Application -ErrorAction Stop).Source
+    $git = (Get-Command git.exe -CommandType Application -ErrorAction Stop | Select-Object -First 1).Source
     $url = & $git -C $PSScriptRoot remote get-url origin
     if ($LASTEXITCODE -or $url -notmatch '^(https://github\.com/|git@github\.com:)mouadhamdouchi/ScrollCraft(\.git)?$') {
         throw 'Expected the ScrollCraft origin. For a reviewed local copy, use -FromCheckout.'
