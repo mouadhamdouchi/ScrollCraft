@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="#installation">Install</a> · <a href="#quick-start">Try it</a> · <a href="#prompt-library">Prompts</a> · <a href="#how-it-works">Architecture</a> · <a href="#troubleshooting">Troubleshooting</a>
+  <a href="#installation">Install</a> · <a href="#quick-start">Try it</a> · <a href="#prompt-library">Prompts</a> · <a href="#how-it-works">Architecture</a> · <a href="#troubleshooting">Troubleshooting</a> · <a href="#contributing">Contribute</a>
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
   <sub>Sunfold, an included demo site. This silent excerpt runs at 1.35× speed. The full export includes narration, captions, music and sound effects.</sub>
 </p>
 
-ScrollCraft gives Codex a Windows skill called **`$website-storytelling`**. Give it a URL or a local web project. Codex picks a task worth showing, writes the script, records the real interface and delivers an MP4 with a storyboard and subtitles.
+**ScrollCraft** turns a website or local web project into a narrated product demo. Its **`$website-storytelling`** skill for Codex on Windows follows a real task from the first click to the result. Codex writes the script, records the interface and delivers a 1080p MP4, an illustrated storyboard and subtitles.
 
 In [Sunfold](examples/sunfold/index.html), the question is simple. A photographer has one evening in Lisbon. When should they arrive for a portrait? The recording follows the decision from the first click through the golden-hour selection and a twenty-minute setup allowance. The final screen gives the answer, **20:09**.
 
@@ -59,8 +59,8 @@ The default job folder is `Videos\Website Storytelling\<timestamp>\`. Codex can 
 | Requirement | Details |
 | --- | --- |
 | Operating system | Windows 11 x64 with 64-bit Windows PowerShell 5.1. Other systems have not been qualified. |
-| Before installing | [Codex](https://developers.openai.com/codex/) with local skills enabled and [Git for Windows](https://gitforwindows.org/) with Git Credential Manager. Start a new PowerShell window after installing Git. |
-| Repository access | Sign in to the GitHub account with read access to **mouadhamdouchi/ScrollCraft**. A private repository requires an invitation for each collaborator. |
+| Before installing | [Codex](https://developers.openai.com/codex/) with local skills enabled and [Git for Windows](https://gitforwindows.org/). Start a new PowerShell window after installing Git. |
+| Repository access | Anyone can clone the public repository over HTTPS without a GitHub account. |
 | Connectivity | GitHub, Node.js, PyPI, npm and Playwright download servers during setup. Codex and live sites need their normal connections. |
 | Storage | Allow several GB for downloaded tools, recordings and temporary frames. Long or animated sites take more space. |
 | Runtime | The installer supplies Python, Node.js, Chromium Headless Shell, WebKit, FFmpeg, FFprobe, Remotion and Kokoro for the current Windows user. It uses Windows `curl.exe` and `tar.exe`. |
@@ -75,12 +75,12 @@ Open **Windows PowerShell** as your normal user. On a new computer with the prer
 git clone https://github.com/mouadhamdouchi/ScrollCraft.git "$env:LOCALAPPDATA\ScrollCraft-src"; if ($LASTEXITCODE -eq 0) { powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$env:LOCALAPPDATA\ScrollCraft-src\install.ps1" }
 ```
 
-The command clones into `%LOCALAPPDATA%\ScrollCraft-src` and starts the installer only if Git succeeds. Complete GitHub's sign-in prompt if one appears. The execution policy switch applies to that PowerShell process only. Keep the checkout for [updates and removal](#maintenance).
+The command clones into `%LOCALAPPDATA%\ScrollCraft-src` and starts the installer only if Git succeeds. The execution policy switch applies to that PowerShell process only. Keep the checkout for [updates and removal](#maintenance).
 
 <details>
 <summary><strong>Step-by-step installation and first test</strong></summary>
 
-1. Confirm that you can open the private repository in GitHub. Check the Git installation with `git --version`.
+1. Open Windows PowerShell and run `git --version` to check that Git is installed.
 2. Clone to a new directory and enter it.
 
    ```powershell
@@ -235,7 +235,7 @@ Set-Location -LiteralPath "$env:LOCALAPPDATA\ScrollCraft-src"
 
 | Task | Command |
 | --- | --- |
-| Update from the private repository | `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\update.ps1` |
+| Update from GitHub | `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\update.ps1` |
 | Reinstall dependencies and check the result | `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\install.ps1 -Repair` |
 | Preview removal | `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\uninstall.ps1 -WhatIf` |
 | Uninstall the managed runtime and skills | `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\uninstall.ps1` |
@@ -246,6 +246,9 @@ Updates require a clean checkout on `main` and fast-forward only. Modified skill
 
 ```text
 ScrollCraft/
+├── LICENSE                      Project license
+├── THIRD_PARTY.md               Dependency licenses and upstream credits
+├── CONTRIBUTING.md              Development and testing guide
 ├── install.ps1                  Per-user installation
 ├── update.ps1                   Fast-forward update and reinstall
 ├── uninstall.ps1                Managed removal
@@ -265,7 +268,7 @@ ScrollCraft/
 
 | Symptom | What to do |
 | --- | --- |
-| Git reports “Repository not found” or 403 | Accept the invitation. Confirm Git Credential Manager is using the invited account. Never paste a token into the command. |
+| Git reports “Repository not found” or 403 | Check the URL with `git ls-remote https://github.com/mouadhamdouchi/ScrollCraft.git HEAD`. If it fails, check your network or proxy settings. The public clone URL needs no token. |
 | Git says the destination already exists | If it is your ScrollCraft checkout, use the update command. Keep unrelated directories untouched. |
 | A checksum or browser download fails | Check network access, disk space and any proxy restrictions. Retry the installer. Never disable verification. |
 | An existing skill blocks setup | Review the named folder. Use `-BackupExisting` to save a copy and install this version. |
@@ -292,9 +295,9 @@ The renderer, speech engine and mixer run locally. The workflow does not upload 
 </details>
 
 <details>
-<summary>Can friends install it from the link?</summary>
+<summary>How do I share ScrollCraft with a friend?</summary>
 
-Only after they have read access to this private repository. The installation command contains no credentials. They sign in to GitHub themselves.
+Send them the [installation instructions](https://github.com/mouadhamdouchi/ScrollCraft#installation). They can clone the repository without signing in to GitHub. They will need their own Codex setup and a compatible Windows machine.
 
 </details>
 
@@ -323,10 +326,14 @@ Ideas under consideration, with no promised delivery dates.
 
 ## Contributing
 
-Invited contributors can start with [the contribution guide](CONTRIBUTING.md). Include a reproducible test and keep private recordings and machine-specific files out of commits.
+Found a bug or have a demo idea? [Open an issue](https://github.com/mouadhamdouchi/ScrollCraft/issues) with a small public example. For code or documentation changes, fork the repository and follow the [contribution guide](CONTRIBUTING.md). Keep credentials, private recordings and machine-specific files out of issues and commits.
 
 ## License and acknowledgments
 
-ScrollCraft is a private project. See [the copyright notice](LICENSE) and [third-party acknowledgments](THIRD_PARTY.md). Thanks to exploraX for the MIT-licensed [Cinematic Skill](https://github.com/Moh4696/cinematic-skill) and [Open 3D Skills](https://github.com/Moh4696/open-3d-skills).
+See the [project license](LICENSE) for the terms covering ScrollCraft's original work.
+
+Thanks to exploraX for [Cinematic Skill](https://github.com/Moh4696/cinematic-skill) and [Open 3D Skills](https://github.com/Moh4696/open-3d-skills). The three bundled companion skills retain their MIT notices.
+
+The installer downloads separate tools and models with their own terms, including [Remotion](https://www.remotion.dev/pricing). See [third-party licenses and credits](THIRD_PARTY.md) for details. Check your rights to the material you record before sharing a video.
 
 **Author** · [Mouad Hamdouchi](https://github.com/mouadhamdouchi)

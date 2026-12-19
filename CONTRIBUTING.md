@@ -1,10 +1,17 @@
 # Contributing to ScrollCraft
 
-Development happens in the private repository. Use an invited account, start from current `main`, and make a short-lived branch. Keep fixes small enough to review independently. Open a pull request describing the user-visible change, its tradeoffs and the tests you ran.
+We welcome documentation fixes, reproducible bug reports and code changes. For a bug, [open an issue](https://github.com/mouadhamdouchi/ScrollCraft/issues) with the expected result, what happened and a minimal public example.
 
-## Before sending a change
+## Submit a pull request
 
-1. Work from the Git checkout. Files installed under the Codex skills folder are copies. Use the local checkout update command below to test your modifications.
+1. Fork [ScrollCraft](https://github.com/mouadhamdouchi/ScrollCraft) and clone your fork into a separate development folder. Keep the checkout used for normal updates intact.
+2. Start a branch from the latest `main`, for example with `git switch -c docs/first-run`.
+3. Make one focused change. For documentation, preview the Markdown and check links and examples. For code, run the relevant tests below.
+4. Push the branch to your fork and open a pull request against `mouadhamdouchi/ScrollCraft` on `main`. Describe the change, why it helps and what you tested.
+
+## Testing code changes
+
+1. Work from the Git checkout. Files installed under the Codex skills folder are copies. Run the commands below from your fork. The `-FromCheckout` flag uses your local changes and skips the pull from the official repository.
 2. Use a disposable Windows account or temporary installation profile for installer and removal tests. Keep projects, completed videos and working installations outside the test directory.
 3. Run the Sunfold preview. Review the state changes, the shot sheet, script and caption timing. For rendering changes run the complete test, then inspect the decoded review sheet and listen to the result.
 4. Test both a local static path and a loopback URL when changing capture. Verify that the source tree remains unchanged, including ignored files. Add a small reproduction for a regression.
