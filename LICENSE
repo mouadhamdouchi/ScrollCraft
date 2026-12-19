@@ -1,11 +1,21 @@
-ScrollCraft
-Copyright (c) 2026 Mouad Hamdouchi. All rights reserved.
+MIT License
 
-This repository is private. No public open-source license has been granted
-for original ScrollCraft code, documentation or media. Access and use are
-subject to the repository owner's permission. Ask the owner before publishing,
-redistributing or sublicensing original material.
+Copyright (c) 2026 Mouad Hamdouchi
 
-Third-party code retains its original license. In particular, the upstream
-Cinematic Skill and Open 3D Skills files are covered by their respective MIT
-notices in the skills directories. See THIRD_PARTY.md for details.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -5,6 +5,7 @@
   <a href="#installation"><img alt="Windows 11 x64" src="https://img.shields.io/badge/Windows_11-x64-2563eb?style=flat-square"></a>
   <a href="#quick-start"><img alt="Codex skill" src="https://img.shields.io/badge/Codex-skill-17202a?style=flat-square"></a>
   <a href="#exports"><img alt="MP4 at 60 FPS" src="https://img.shields.io/badge/MP4-60_FPS-147d68?style=flat-square"></a>
+  <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/License-MIT-2563eb?style=flat-square"></a>
 </p>
 
 <p align="center">
@@ -17,7 +18,7 @@
   <sub>Sunfold, an included demo site. This silent excerpt runs at 1.35× speed. The full export includes narration, captions, music and sound effects.</sub>
 </p>
 
-**ScrollCraft** turns a website or local web project into a narrated product demo. Its **`$website-storytelling`** skill for Codex on Windows follows a real task from the first click to the result. Codex writes the script, records the interface and delivers a 1080p MP4, an illustrated storyboard and subtitles.
+**ScrollCraft** is an open-source toolkit for Codex on Windows. Give its **`$website-storytelling`** skill a URL or a local web project. Codex chooses a task to demonstrate, writes the script and records the real interface from the first click to the result. You get a narrated 1080p MP4, an illustrated storyboard and subtitles.
 
 In [Sunfold](examples/sunfold/index.html), the question is simple. A photographer has one evening in Lisbon. When should they arrive for a portrait? The recording follows the decision from the first click through the golden-hour selection and a twenty-minute setup allowance. The final screen gives the answer, **20:09**.
 
@@ -246,7 +247,7 @@ Updates require a clean checkout on `main` and fast-forward only. Modified skill
 
 ```text
 ScrollCraft/
-├── LICENSE                      Project license
+├── LICENSE                      MIT License
 ├── THIRD_PARTY.md               Dependency licenses and upstream credits
 ├── CONTRIBUTING.md              Development and testing guide
 ├── install.ps1                  Per-user installation
@@ -330,7 +331,7 @@ Found a bug or have a demo idea? [Open an issue](https://github.com/mouadhamdouc
 
 ## License and acknowledgments
 
-See the [project license](LICENSE) for the terms covering ScrollCraft's original work.
+ScrollCraft's original code and documentation are available under the [MIT License](LICENSE). You can use, modify and redistribute them, including in commercial projects. Keep the copyright and permission notices with all copies or substantial portions of the software.
 
 Thanks to exploraX for [Cinematic Skill](https://github.com/Moh4696/cinematic-skill) and [Open 3D Skills](https://github.com/Moh4696/open-3d-skills). The three bundled companion skills retain their MIT notices.
 

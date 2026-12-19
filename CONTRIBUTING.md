@@ -4,6 +4,8 @@ We welcome documentation fixes, reproducible bug reports and code changes. For a
 
 ## Submit a pull request
 
+ScrollCraft uses the [MIT License](LICENSE). Please contribute only work you have the right to share under these terms. Preserve the [license notices](THIRD_PARTY.md) for third-party code.
+
 1. Fork [ScrollCraft](https://github.com/mouadhamdouchi/ScrollCraft) and clone your fork into a separate development folder. Keep the checkout used for normal updates intact.
 2. Start a branch from the latest `main`, for example with `git switch -c docs/first-run`.
 3. Make one focused change. For documentation, preview the Markdown and check links and examples. For code, run the relevant tests below.
