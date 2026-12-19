@@ -11,6 +11,7 @@ Assert-DirectChild $homeDir $runtime
 Assert-DirectChild $homeDir $receipt
 $cache = Join-Path $homeDir 'cache'
 Assert-DirectChild $homeDir $cache
+if (-not $PSCmdlet.ShouldProcess($homeDir,'Remove the managed runtime, skills and installation record')) { return }
 $managed = @()
 foreach ($name in $names) {
     $target = Join-Path $skillRoot $name
@@ -21,7 +22,7 @@ foreach ($name in $names) {
     }
     $managed += $target
 }
-if (-not $PSCmdlet.ShouldProcess($homeDir,'Remove the managed runtime, skills and installation record')) { return }
+
 foreach ($target in $managed) {
     Assert-DirectChild $skillRoot $target
     Remove-Item -LiteralPath $target -Recurse -Force
